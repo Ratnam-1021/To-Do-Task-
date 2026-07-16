@@ -1,0 +1,6 @@
+{
+  "name": "To Do",
+  "description": "An elegant, high-fidelity Material 3 task manager designed for a beautiful and fluid productivity experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
